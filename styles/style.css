@@ -1,0 +1,44 @@
+a {
+	text-decoration: none;
+	color:#4E6FAE;
+	font-size: 26px;
+	font-weight: 700;
+	margin: 0px 40px;
+}
+nav {
+	display: inline;
+	vertical-align: top;
+}
+header {
+	padding: 54px 52px;
+}
+
+
+
+
+.container {
+	background-color: #E7E7E7;
+	padding: 93px 40px 93px 130px;
+
+
+
+}
+#info {
+	font-size: 40px;
+	color: #4E6FAE;
+}
+#line {
+	width: 2px;
+	height: 48px;
+	background-color: #5012D5;
+	display: inline-block;
+	margin: 0px 41px;
+}
+#facebook {
+	width: 50px;
+	height: 50px;
+}
+#youtube {
+	width: 50px;
+	height: 50px;
+}
